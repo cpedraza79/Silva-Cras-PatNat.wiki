@@ -14,4 +14,4 @@ Specific
 
 # The Team
 
-![The Team](https://drive.google.com/open?id=15-abSfsWI75n5bSrK7r_BB4HjsQsm8hs)
+![The Team](https://drive.google.com/file/d/15-abSfsWI75n5bSrK7r_BB4HjsQsm8hs/view?usp=sharing)
