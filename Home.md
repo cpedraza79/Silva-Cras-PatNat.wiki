@@ -13,5 +13,4 @@ Specific
 ### Estimate the deforestation's reduction along with the route for its technological adoption, as a tool to improve the proccesses of monitoring compliance for the conservation agreements signed under the Conservation and Governance Program.
 
 # The Team
-
-https://drive.google.com/file/d/15-abSfsWI75n5bSrK7r_BB4HjsQsm8hs/view?usp=sharing
+![]( https://github.com/cpedraza79/Silva-Cras-PatNat/issues/1#issue-605716871)
